@@ -1,0 +1,183 @@
+% =================================================================================
+% ONE-PAGE CV TEMPLATE
+% Based on the custom class 'nbrcv.cls'
+% =================================================================================
+
+\documentclass[11pt,a4paper]{article}
+
+% ==================== PACKAGES & SETTINGS (Formerly nbrcv.cls) ====================
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{needspace}
+
+% Color scheme
+\definecolor{headercolor}{RGB}{0,51,102}  % Dark Blue
+\definecolor{accentcolor}{RGB}{0,102,204} % Lighter Blue
+
+% Hyperref setup
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accentcolor,
+  urlcolor=accentcolor,
+  pdfauthor={[Your Name]},
+  pdftitle={[Your Name] - CV},
+  pdfsubject={CV},
+  pdfkeywords={Key, Words, Go, Here}
+}
+
+% Section header command
+\newcommand{\sectionheader}[1]{%
+  \Needspace{6\baselineskip}%
+  \vspace{8pt}%
+  \noindent{\Large\bfseries\color{headercolor}#1}%
+  \vspace{1pt}\par\noindent\textcolor{accentcolor}{\rule{\linewidth}{1.2pt}}%
+  \vspace{5pt}%
+}
+
+% Compact itemize settings
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=3pt,itemsep=2pt}
+
+% Spacing tolerance for better justification
+\emergencystretch=1.5em
+\tolerance=2000
+
+% ==================== DOCUMENT CONTENT ====================
+\begin{document}
+
+% -------------------- HEADER --------------------
+\begin{center}
+  {\Huge\bfseries\color{headercolor}[YOUR NAME]}\\[3pt]
+  {\large\color{accentcolor}[Professional Title] | [Secondary Title] | [Specialization]}\\[6pt]
+  \href{mailto:email@example.com}{email@example.com} | 
+  +1 555 123 4567 | 
+  [City, Country]\
+  \href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile} | 
+  \href{https://github.com/yourusername}{github.com/yourusername} | 
+  \href{https://yourwebsite.com}{yourwebsite.com}
+\end{center}
+
+% -------------------- PROFESSIONAL SUMMARY --------------------
+\sectionheader{Professional Summary}
+\noindent
+[Write a professional summary here. Example: Experienced software engineer specializing in distributed systems and cloud architecture. Proven track record of building scalable applications and leading technical teams. Expertise in Go, Python, and Kubernetes. Passionate about open source and security automation.]
+
+% -------------------- CERTIFICATIONS --------------------
+\sectionheader{Professional Certifications}
+
+\noindent\textbf{In Progress ([Year]):}\
+[Certification Name] (Expected: [Date]) $\cdot$ [Certification Name]
+
+\vspace{3pt}
+\noindent\textbf{Completed:}\
+[Certification 1] $\cdot$ [Certification 2] $\cdot$ [Certification 3] $\cdot$ [Certification 4]
+
+% -------------------- CORE TECHNICAL SKILLS --------------------
+\sectionheader{Core Technical Skills}
+
+\noindent\textbf{[Category 1 (e.g., Languages)]:} [Skill 1] $\cdot$ [Skill 2] $\cdot$ [Skill 3] $\cdot$ [Skill 4]
+
+\vspace{3pt}
+\noindent\textbf{[Category 2 (e.g., Cloud/DevOps)]:} [Skill 1] $\cdot$ [Skill 2] $\cdot$ [Skill 3] $\cdot$ [Skill 4]
+
+\vspace{3pt}
+\noindent\textbf{[Category 3 (e.g., Security)]:} [Skill 1] $\cdot$ [Skill 2] $\cdot$ [Skill 3] $\cdot$ [Skill 4]
+
+\vspace{3pt}
+\noindent\textbf{[Category 4 (e.g., Tools)]:} [Tool 1] $\cdot$ [Tool 2] $\cdot$ [Tool 3] $\cdot$ [Tool 4]
+
+% -------------------- PROFESSIONAL EXPERIENCE --------------------
+\sectionheader{Professional Experience}
+
+\noindent\textbf{[Job Title]} \hfill [City, Country]\
+[Company Name] \hfill [Start Date]--[End Date]
+\begin{itemize}
+  \item [Action verb] [what you did] resulting in [quantifiable outcome].
+  \item Led the development of [project name], improving [metric] by [percentage].
+  \item Designed and implemented [system/feature] using [technologies].
+  \item Collaborated with [team/stakeholders] to deliver [product] on time and under budget.
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{[Job Title]} \hfill [City, Country]\
+[Company Name] \hfill [Start Date]--[End Date]
+\begin{itemize}
+  \item [Action verb] [what you did] resulting in [quantifiable outcome].
+  \item Maintained [system/codebase] ensuring [uptime/reliability].
+  \item Automated [process] reducing manual effort by [percentage].
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{[Job Title]} \hfill [City, Country]\
+[Company Name] \hfill [Start Date]--[End Date]
+\begin{itemize}
+  \item [Action verb] [what you did] resulting in [quantifiable outcome].
+  \item Successfully delivered [project] which enabled [business capability].
+\end{itemize}
+
+% -------------------- RESEARCH & PUBLICATIONS --------------------
+\sectionheader{Independent Research & White Papers}
+
+\noindent\textit{All research available at: \href{https://yourwebsite.com}{yourwebsite.com}}
+
+\vspace{3pt}
+\noindent\textbf{[Research Area 1]}: 
+\begin{itemize}
+  \item ``[Paper Title]'' --- [Brief description of the research paper or publication]
+  \item ``[Paper Title]'' --- [Brief description of the research paper or publication]
+\end{itemize}
+
+\vspace{3pt}
+\noindent\textbf{[Research Area 2]}: 
+\begin{itemize}
+  \item ``[Paper Title]'' --- [Brief description of the research paper or publication]
+\end{itemize}
+
+% -------------------- KEY PROJECTS --------------------
+\sectionheader{Key Technical Projects}
+
+\noindent\textbf{[Project Name]} --- [Description of project]. Built with [Tech Stack]. Features included [Key Feature 1], [Key Feature 2].
+
+\vspace{3pt}
+\noindent\textbf{[Project Name]} --- [Description of project]. [Key Metric/Outcome].
+
+\vspace{3pt}
+\noindent\textbf{[Project Name]} --- [Description of project].
+
+% -------------------- EDUCATION --------------------
+\sectionheader{Education}
+
+\noindent\textbf{[University Name]} \hfill [City, Country]\
+[Degree Name] in [Major] \hfill [Graduation Date]\
+\textit{Focus: [Area of Focus]}
+
+\vspace{3pt}
+\noindent\textbf{[University Name]} \hfill [City, Country]\
+[Degree Name] \hfill [Graduation Date]
+
+% -------------------- PORTFOLIO --------------------
+\sectionheader{Portfolio & Community}
+
+\begin{itemize}
+  \item \textbf{GitHub:} \href{https://github.com/yourusername}{github.com/yourusername} --- [Description of GitHub activity]
+  \item \textbf{Portfolio:} \href{https://yourwebsite.com}{yourwebsite.com} --- [Description of portfolio]
+  \item \textbf{Community:} [Description of community involvement, open source contributions, etc.]
+\end{itemize}
+
+% -------------------- LANGUAGES --------------------
+\sectionheader{Languages}
+
+\noindent [Language 1] (Native) $\cdot$ [Language 2] (Fluent) $\cdot$ [Language 3] (Basic)
+
+% -------------------- FOOTER --------------------
+\vfill
+\small\begin{center}
+[Relocation Preference / Citizenship / Clearance Status] \\
+[Additional Footer Info]
+\end{center}
+
+\end{document}
