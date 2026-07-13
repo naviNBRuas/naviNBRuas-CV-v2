@@ -3,12 +3,12 @@
 \ProvidesClass{nbrcv}[2026/01/17 Custom CV class for Navin B. Ruas]
 
 % Base class
-\LoadClass[11pt,a4paper]{article}
+\LoadClass[10pt,a4paper]{article}
 
 % Packages
 \RequirePackage[utf8]{inputenc}
 \RequirePackage{lmodern}
-\RequirePackage[margin=0.65in]{geometry}
+\RequirePackage[top=0.8in,bottom=0.8in,left=0.85in,right=0.85in]{geometry}
 \RequirePackage{hyperref}
 \RequirePackage{enumitem}
 \RequirePackage{xcolor}
@@ -32,7 +32,7 @@
 
 % Section header
 \newcommand{\sectionheader}[1]{%
-  \Needspace{6\baselineskip}%
+  \Needspace{5\baselineskip}%
   \vspace{8pt}%
   \noindent{\Large\bfseries\color{headercolor}#1}%
   \vspace{1pt}\par\noindent\textcolor{accentcolor}{\rule{\linewidth}{1.2pt}}%
