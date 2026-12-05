@@ -382,7 +382,7 @@ Please:
 
 - 💼 LinkedIn: [navinbruas](https://www.linkedin.com/in/navinbruas/)
 - 🐙 GitHub: [@naviNBRuas](https://github.com/naviNBRuas)
-- 📧 Email: [founder@nbr.company](mailto:founder@nbr.company)
+- 📧 Email: [contact@navinbruas.com](mailto:contact@navinbruas.com)
 
 ### Need Help?
 
